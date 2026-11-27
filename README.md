@@ -2,9 +2,9 @@
 
 Privacy-first visitor stats for WordPress: no cookies, no stored IPs. Export CSV/JSON and share expiring read-only report links.
 
-![Preview](docs/preview.png)
+![Preview](screenshots/preview.png)
 
-![Preview 2](docs/preview2.png)
+![Preview 2](screenshots/preview2.png)
 
 ## Install
 
